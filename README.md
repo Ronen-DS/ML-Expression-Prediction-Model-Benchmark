@@ -6,7 +6,7 @@
 train a model on them and predict everyone else?**
 
 Many models output gene expression: they predict a full transcriptome (~20,000 genes) from
-something cheaper or easier to obtain. Gene-by-gene accuracy (e.g. correlation between
+something cheaper or easier to obtain, such as a gene panel or a DNA methylome. Gene-by-gene accuracy (e.g. correlation between
 predicted and measured values) doesn't show whether the *biology* survives the prediction.
 This repository evaluates a model at the **pathway level**:
 
