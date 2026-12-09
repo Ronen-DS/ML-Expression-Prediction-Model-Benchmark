@@ -1,0 +1,6 @@
+numpy
+pandas>=2.0
+gseapy>=1.0
+scikit-learn
+matplotlib
+seaborn>=0.12

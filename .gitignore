@@ -1,0 +1,27 @@
+# ---- Data: never commit input data ----
+*.pkl
+*.pkl.bak
+*.gmt
+demo_data/
+cindex_tables/
+
+# ---- Generated results ----
+results/
+figures/
+*.tiff
+*.tif
+*.png
+# ...except the images shown in the README
+!docs/*.png
+
+# ---- Local / scratch ----
+scratch/
+original_scripts_backup/
+.claude/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
